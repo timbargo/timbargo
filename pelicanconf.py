@@ -1,6 +1,6 @@
 AUTHOR = 'Tim Bargo'
 SITENAME = 'Tim Bargo'
-SITEURL = ''
+SITEURL = 'https://timbargo.com'
 
 PATH = 'content'
 
